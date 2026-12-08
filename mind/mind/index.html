@@ -1,0 +1,833 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-HK">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="YOASOBI「SUPER PLANET 超惑星」巡迴 2026-27 香港觀戰指南：香港站已確認，其他亞洲及大洋洲場次、票價、開售與航班資料，附未經證實項目與資料來源。">
+<title>YOASOBI SUPER PLANET 超惑星巡迴|香港歌迷觀戰指南</title>
+<style>
+  :root {
+    --bg: #0b0e17;
+    --surface: #151a2b;
+    --surface-2: #1b2135;
+    --border: #242c44;
+    --border-soft: #1d2438;
+    --text: #e8ecf7;
+    --text-dim: #a3abc4;
+    --text-faint: #7d869f;
+    --accent: #35d6c4;
+    --accent-dim: #1c7f76;
+    --green: #3ecf8e;
+    --green-bg: rgba(62, 207, 142, 0.13);
+    --amber: #f2b53c;
+    --amber-bg: rgba(242, 181, 60, 0.14);
+    --red: #f2637e;
+    --red-bg: rgba(242, 99, 126, 0.13);
+    --gray: #8f98b3;
+    --gray-bg: rgba(143, 152, 179, 0.14);
+    --radius: 14px;
+    --radius-sm: 10px;
+    --shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+  }
+
+  * { box-sizing: border-box; }
+
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 78px;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, "Segoe UI", "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+    line-height: 1.7;
+    font-size: 16px;
+  }
+
+  a {
+    color: var(--accent);
+    text-decoration: none;
+    overflow-wrap: anywhere;
+  }
+  a:hover { text-decoration: underline; }
+  a:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+
+  .wrap {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 18px;
+  }
+
+  .nav {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: rgba(11, 14, 23, 0.94);
+    border-bottom: 1px solid var(--border);
+    backdrop-filter: saturate(150%) blur(8px);
+    -webkit-backdrop-filter: saturate(150%) blur(8px);
+  }
+  .nav-inner {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+  .nav-inner::-webkit-scrollbar { display: none; }
+  .brand {
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    white-space: nowrap;
+    color: var(--text);
+    font-size: 0.86rem;
+  }
+  .brand span { color: var(--accent); }
+  .nav-links {
+    display: flex;
+    gap: 4px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    white-space: nowrap;
+  }
+  .nav-links a {
+    display: inline-block;
+    padding: 14px 10px;
+    font-size: 0.88rem;
+    color: var(--text-dim);
+    border-bottom: 2px solid transparent;
+  }
+  .nav-links a:hover {
+    color: var(--accent);
+    text-decoration: none;
+    border-bottom-color: var(--accent-dim);
+  }
+
+  .hero {
+    padding: 54px 0 34px;
+    border-bottom: 1px solid var(--border-soft);
+    background:
+      radial-gradient(900px 340px at 12% -10%, rgba(53, 214, 196, 0.10), transparent 70%),
+      radial-gradient(760px 320px at 92% 0%, rgba(120, 90, 220, 0.10), transparent 72%);
+  }
+  .eyebrow {
+    font-size: 0.8rem;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin: 0 0 12px;
+  }
+  h1 {
+    font-size: clamp(1.9rem, 5.4vw, 3.1rem);
+    line-height: 1.22;
+    margin: 0 0 12px;
+    letter-spacing: 0.01em;
+  }
+  h1 .jp { color: var(--text-dim); font-weight: 600; }
+  .hero-sub {
+    color: var(--text-dim);
+    max-width: 62ch;
+    margin: 0 0 22px;
+  }
+  .chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 0 0 14px;
+  }
+  .chip {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--text-dim);
+    font-size: 0.83rem;
+  }
+  .chip.accent {
+    border-color: var(--accent-dim);
+    background: rgba(53, 214, 196, 0.10);
+    color: var(--accent);
+    font-weight: 600;
+  }
+
+  section { padding: 46px 0; }
+  section + section { border-top: 1px solid var(--border-soft); }
+  .sec-head { margin-bottom: 26px; }
+  h2 {
+    font-size: clamp(1.35rem, 3.6vw, 1.85rem);
+    margin: 0 0 6px;
+    letter-spacing: 0.01em;
+  }
+  .sec-head p {
+    margin: 0;
+    color: var(--text-dim);
+    max-width: 70ch;
+  }
+
+  .callout {
+    display: flex;
+    gap: 14px;
+    padding: 18px 20px;
+    border-radius: var(--radius);
+    border: 1px solid rgba(242, 181, 60, 0.45);
+    background: var(--amber-bg);
+    color: var(--text);
+  }
+  .callout .ico {
+    flex: 0 0 auto;
+    font-size: 1.2rem;
+    line-height: 1.4;
+  }
+  .callout h3 {
+    margin: 0 0 6px;
+    font-size: 1.02rem;
+  }
+  .callout p { margin: 0; color: var(--text-dim); }
+  .callout ul { margin: 8px 0 0; padding-left: 20px; color: var(--text-dim); }
+  .callout li { margin-bottom: 4px; }
+
+  .badge {
+    display: inline-block;
+    padding: 2px 9px;
+    border-radius: 999px;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    line-height: 1.7;
+    white-space: nowrap;
+    vertical-align: middle;
+  }
+  .badge.confirmed { background: var(--green-bg); color: var(--green); border: 1px solid rgba(62, 207, 142, 0.4); }
+  .badge.unconfirmed { background: var(--amber-bg); color: var(--amber); border: 1px solid rgba(242, 181, 60, 0.45); }
+  .badge.soldout { background: var(--red-bg); color: var(--red); border: 1px solid rgba(242, 99, 126, 0.42); }
+  .badge.tba { background: var(--gray-bg); color: var(--gray); border: 1px solid rgba(143, 152, 179, 0.38); }
+  .badge-note {
+    font-size: 0.8rem;
+    color: var(--amber);
+    font-weight: 600;
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+  @media (min-width: 760px) {
+    .grid.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 22px;
+    box-shadow: var(--shadow);
+  }
+  .card.featured {
+    border-color: var(--accent-dim);
+    background: linear-gradient(180deg, rgba(53, 214, 196, 0.07), transparent 42%), var(--surface);
+    padding: 26px;
+  }
+  .card h3 {
+    margin: 0 0 4px;
+    font-size: 1.28rem;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 9px;
+  }
+  .card.featured h3 { font-size: 1.5rem; }
+  .card .en {
+    display: block;
+    color: var(--text-faint);
+    font-size: 0.8rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+  }
+  .card .meta-line {
+    color: var(--text-dim);
+    font-size: 0.9rem;
+    margin: 0 0 16px;
+  }
+
+  dl.fields { margin: 0; }
+  dl.fields dt {
+    margin-top: 14px;
+    font-weight: 700;
+    font-size: 0.95rem;
+    color: var(--text);
+  }
+  dl.fields dt .en-label {
+    font-weight: 400;
+    font-size: 0.72rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--text-faint);
+    margin-left: 6px;
+  }
+  dl.fields dd {
+    margin: 4px 0 0;
+    color: var(--text-dim);
+    font-size: 0.94rem;
+  }
+  dl.fields dd a { font-weight: 600; }
+  .loc-note { color: var(--text-faint); font-size: 0.86rem; }
+
+  .tips {
+    margin: 18px 0 0;
+    padding: 14px 16px;
+    border-radius: var(--radius-sm);
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--accent);
+    font-size: 0.9rem;
+    color: var(--text-dim);
+  }
+  .tips p { margin: 0 0 6px; }
+  .tips p:last-child { margin-bottom: 0; }
+  .tips strong { color: var(--text); }
+
+  .filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 0 0 22px;
+  }
+  .filters button {
+    font: inherit;
+    font-size: 0.86rem;
+    padding: 7px 14px;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--text-dim);
+    cursor: pointer;
+  }
+  .filters button:hover { color: var(--accent); border-color: var(--accent-dim); }
+  .filters button[aria-pressed="true"] {
+    background: rgba(53, 214, 196, 0.13);
+    border-color: var(--accent);
+    color: var(--accent);
+    font-weight: 700;
+  }
+  .filters button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+  .plain-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 12px;
+  }
+  .plain-list > li {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 14px 16px;
+  }
+  .plain-list > li .row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 4px;
+  }
+  .plain-list > li p { margin: 0; color: var(--text-dim); font-size: 0.92rem; }
+  .plain-list > li strong { color: var(--text); }
+
+  .sources { list-style: none; margin: 0; padding: 0; counter-reset: src; }
+  .sources li {
+    counter-increment: src;
+    padding: 12px 0 12px 44px;
+    border-bottom: 1px solid var(--border-soft);
+    position: relative;
+  }
+  .sources li:last-child { border-bottom: 0; }
+  .sources li::before {
+    content: counter(src) ".";
+    position: absolute;
+    left: 8px;
+    top: 12px;
+    font-weight: 700;
+    color: var(--accent);
+    font-size: 0.92rem;
+  }
+  .sources .src-name { font-weight: 700; }
+  .sources .src-url { display: block; font-size: 0.84rem; word-break: break-all; }
+  .sources .src-desc { color: var(--text-dim); font-size: 0.88rem; margin: 2px 0 0; }
+
+  footer {
+    border-top: 1px solid var(--border);
+    padding: 32px 0 46px;
+    color: var(--text-faint);
+    font-size: 0.86rem;
+  }
+  footer p { margin: 0 0 6px; }
+
+  .hidden { display: none !important; }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+  }
+</style>
+</head>
+<body>
+
+<nav class="nav" aria-label="頁面導覽">
+  <div class="wrap nav-inner">
+    <div class="brand">YOASOBI <span>SUPER PLANET</span></div>
+    <ul class="nav-links">
+      <li><a href="#hk">香港站</a></li>
+      <li><a href="#others">其他場次</a></li>
+      <li><a href="#japan">日本場</a></li>
+      <li><a href="#tour2027">2MAN 2027</a></li>
+      <li><a href="#unverified">傳聞與未證實</a></li>
+      <li><a href="#watch">觀察清單</a></li>
+      <li><a href="#sources">資料來源</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="eyebrow">Asia-Oceania Tour 2026-27</p>
+    <h1>YOASOBI <span class="jp">超惑星</span><br>SUPER PLANET 巡迴</h1>
+    <p class="hero-sub">11 城巡迴，香港站已確認開唱。本頁整理每個可追場次的地點、票價、開售狀態及由香港出發的實用資料，並標示所有未經官方核實的傳聞。</p>
+    <div class="chips">
+      <span class="chip">11 城巡迴</span>
+      <span class="chip">日本場已完成</span>
+      <span class="chip">香港站已確認</span>
+      <span class="chip accent">資料截至 2026-12-08 (Data as of)</span>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <section aria-labelledby="caveat-h">
+    <div class="wrap">
+      <div class="callout">
+        <div class="ico" aria-hidden="true">!</div>
+        <div>
+          <h3 id="caveat-h">核查提示 Caveats</h3>
+          <p>部分官方頁面未能直接核實，票價與售罄狀態來自索引式清單，購票前請以官方渠道為準。</p>
+          <ul>
+            <li>香港站票價與售罄傳聞未經直接核實，請在 Ticketflap 官方頁面再確認。</li>
+            <li>澳洲墨爾本與雪梨的日期及場地只有 wiki 級別來源，屬未經證實。</li>
+            <li>本頁為非官方整理，所有狀態只反映截至 2026-12-08 的公開資訊。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="hk" aria-labelledby="hk-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="hk-h">香港站 <span class="badge confirmed">已確認 CONFIRMED</span></h2>
+        <p>香港站已獲官方確認：兩場門票經 Ticketflap 發售。以下為本頁最完整的場次資料。</p>
+      </div>
+
+      <article class="card featured">
+        <h3>香港 Hong Kong <span class="badge confirmed">已確認</span></h3>
+        <span class="en">AsiaWorld-Arena, AsiaWorld-Expo</span>
+        <p class="meta-line">2027年1月21日(四)、22日(五) 共兩晚</p>
+
+        <dl class="fields">
+          <dt>日期 <span class="en-label">Dates</span></dt>
+          <dd>2027年1月21日(四) 及 1月22日(五)<br>
+            <span class="loc-note">2027-01-21 (Thu) / 2027-01-22 (Fri)</span>
+          </dd>
+
+          <dt>場地 <span class="en-label">Venue</span></dt>
+          <dd>亞洲國際博覽館 Arena（AsiaWorld-Arena, AsiaWorld-Expo）<br>
+            <span class="loc-note">交通提示：港鐵機場快綫博覽館站直達（約略資訊）</span>
+          </dd>
+
+          <dt>公佈 <span class="en-label">Announced</span></dt>
+          <dd>YOASOBI 官方 X 帳號，2026年11月9日</dd>
+
+          <dt>門票 <span class="en-label">Tickets</span></dt>
+          <dd><a href="https://www.ticketflap.com/yoasobi2027" target="_blank" rel="noopener">Ticketflap</a>（官方售票平台）</dd>
+
+          <dt>開售 <span class="en-label">Sale</span></dt>
+          <dd>HSBC Mastercard 優先購票：2026年11月16日<br>
+            公眾開售：2026年11月17日 15:00 HKT
+          </dd>
+
+          <dt>票價 <span class="en-label">Price</span></dt>
+          <dd>約 HK$980 - 1,880（企位優先票 HK$1,880；預留座位 HK$980）<br>
+            <span class="badge unconfirmed">未經證實</span>
+            <span class="badge-note">另有新聞引述 980 - 1,180；兩組數字均未能直接核實，請以 Ticketflap 頁面為準</span>
+          </dd>
+
+          <dt>規則 <span class="en-label">Rules</span></dt>
+          <dd>每筆交易最多 4 張門票；實名制（ID 相符）；電子門票於 2027年1月18日 起發出</dd>
+
+          <dt>時間 <span class="en-label">Start</span></dt>
+          <dd>約 20:00 <span class="badge unconfirmed">未經證實</span>
+            <span class="badge-note">票務清單標示，非官方公佈</span>
+          </dd>
+
+          <dt>售罄狀態 <span class="en-label">Sold out?</span></dt>
+          <dd>兩場均已售罄 <span class="badge soldout">已售罄</span> 據東網 2026-11-18 報道，主辦於官方社交平台宣布（<a href="https://hk.on.cc/hk/bkn/cnt/entertainment/20261118/bkn-20261118210403471-1118_00862_001.html">來源</a>）
+            <span class="badge-note">僅見於二手來源；留意 Ticketflap 是否釋出餘票</span>
+          </dd>
+
+          <dt>由香港出發 <span class="en-label">From HK</span></dt>
+          <dd>本地場次，無需航班；港鐵機場快綫博覽館站直達會場</dd>
+        </dl>
+
+        <div class="tips">
+          <p><strong>注意：</strong>有聚合網站把香港站列為 2027年3月4至7日，與官方公佈的 1月21日及22日 不符，屬錯誤資料，請忽略。</p>
+          <p><strong>建議：</strong>持續查看 Ticketflap 是否有餘票釋出，並留意官方 X <a href="https://x.com/YOASOBI_staff" target="_blank" rel="noopener">@YOASOBI_staff</a> 的最新公告。</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="others" aria-labelledby="others-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="others-h">其他場次 <span class="badge tba">按日期排列</span></h2>
+        <p>亞洲及大洋洲可由香港出發的場次。已開賣的場次大多售罄或結束售票；澳洲兩站仍未經官方確認。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="篩選場次狀態">
+        <button type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button type="button" data-filter="confirmed" aria-pressed="false">只看已確認</button>
+        <button type="button" data-filter="unconfirmed" aria-pressed="false">只看未經證實</button>
+      </div>
+
+      <div class="grid two">
+
+        <article class="card" data-status="confirmed">
+          <h3>台北 <span class="badge confirmed">已確認</span></h3>
+          <span class="en">Taipei Dome, Taiwan</span>
+          <p class="meta-line">2027年1月9日、10日 | 18:00</p>
+          <dl class="fields">
+            <dt>日期 <span class="en-label">Dates</span></dt>
+            <dd>2027年1月9日、10日</dd>
+            <dt>場地 <span class="en-label">Venue</span></dt>
+            <dd>台北大巨蛋（Taipei Dome）<br>
+              <span class="loc-note">信義區 Xinyi District（約略位置）</span>
+            </dd>
+            <dt>門票 <span class="en-label">Tickets</span></dt>
+            <dd><a href="https://ticketplus.com.tw/" target="_blank" rel="noopener">Ticket Plus 遠大售票系統</a></dd>
+            <dt>票價 <span class="en-label">Price</span></dt>
+            <dd>NT$1,800 - 6,880</dd>
+            <dt>銷售狀態 <span class="en-label">Status</span></dt>
+            <dd>全面實名抽籤，每個證件每場限購 1 張。開售期於 2026年9月 進行（信用卡優先購票及抽籤），現已結束。<span class="badge soldout">售票已結束</span> 餘票釋出時間未公佈。</dd>
+            <dt>取票 <span class="en-label">Pickup</span></dt>
+            <dd>7-ELEVEN ibon</dd>
+            <dt>由香港出發 <span class="en-label">From HK</span></dt>
+            <dd>約 2 小時直航</dd>
+          </dl>
+        </article>
+
+        <article class="card" data-status="confirmed">
+          <h3>新加坡 <span class="badge confirmed">已確認</span></h3>
+          <span class="en">National Stadium, Singapore</span>
+          <p class="meta-line">2027年2月20日 | 19:00</p>
+          <dl class="fields">
+            <dt>日期 <span class="en-label">Dates</span></dt>
+            <dd>2027年2月20日</dd>
+            <dt>場地 <span class="en-label">Venue</span></dt>
+            <dd>新加坡國家體育場（National Stadium）<br>
+              <span class="loc-note">Sports Hub / 加冷 Kallang（約略位置）</span>
+            </dd>
+            <dt>門票 <span class="en-label">Tickets</span></dt>
+            <dd><a href="https://ticketmaster.sg" target="_blank" rel="noopener">Ticketmaster SG</a>，另有 <a href="https://yoasobi.sozolive.asia" target="_blank" rel="noopener">yoasobi.sozolive.asia</a></dd>
+            <dt>票價 <span class="en-label">Price</span></dt>
+            <dd>S$108 - 498</dd>
+            <dt>銷售狀態 <span class="en-label">Status</span></dt>
+            <dd>2026年8月18至19日開售；門票早已售罄。<span class="badge soldout">已售罄</span></dd>
+            <dt>備註 <span class="en-label">Note</span></dt>
+            <dd>據報是本巡迴唯一東南亞站</dd>
+            <dt>由香港出發 <span class="en-label">From HK</span></dt>
+            <dd>約 4 小時直航</dd>
+          </dl>
+        </article>
+
+        <article class="card" data-status="unconfirmed">
+          <h3>墨爾本 <span class="badge unconfirmed">未經證實 UNCONFIRMED</span></h3>
+          <span class="en">Melbourne, Australia</span>
+          <p class="meta-line">2027年3月17日 | 只有 wiki 級別來源</p>
+          <dl class="fields">
+            <dt>日期 <span class="en-label">Dates</span></dt>
+            <dd>2027年3月17日 <span class="badge unconfirmed">未經證實</span></dd>
+            <dt>場地 <span class="en-label">Venue</span></dt>
+            <dd>場地資料不一致：其中一個 wiki 來源寫「Afterpay Arena」，本頁不作判定。<span class="badge unconfirmed">未經證實</span></dd>
+            <dt>門票 <span class="en-label">Tickets</span></dt>
+            <dd>未公佈</dd>
+            <dt>票價 <span class="en-label">Price</span></dt>
+            <dd>未公佈</dd>
+            <dt>銷售狀態 <span class="en-label">Status</span></dt>
+            <dd>未公佈 <span class="badge tba">待公佈</span></dd>
+            <dt>由香港出發 <span class="en-label">From HK</span></dt>
+            <dd>約 9.5 小時直航</dd>
+          </dl>
+        </article>
+
+        <article class="card" data-status="unconfirmed">
+          <h3>雪梨 <span class="badge unconfirmed">未經證實 UNCONFIRMED</span></h3>
+          <span class="en">Sydney, Australia</span>
+          <p class="meta-line">2027年3月19日 | 只有 wiki 級別來源</p>
+          <dl class="fields">
+            <dt>日期 <span class="en-label">Dates</span></dt>
+            <dd>2027年3月19日 <span class="badge unconfirmed">未經證實</span></dd>
+            <dt>場地 <span class="en-label">Venue</span></dt>
+            <dd>同樣有 wiki 來源寫「Afterpay Arena」，本頁不作判定。<span class="badge unconfirmed">未經證實</span></dd>
+            <dt>門票 <span class="en-label">Tickets</span></dt>
+            <dd>未公佈</dd>
+            <dt>票價 <span class="en-label">Price</span></dt>
+            <dd>未公佈</dd>
+            <dt>銷售狀態 <span class="en-label">Status</span></dt>
+            <dd>未公佈 <span class="badge tba">待公佈</span></dd>
+            <dt>由香港出發 <span class="en-label">From HK</span></dt>
+            <dd>約 9 小時直航</dd>
+          </dl>
+        </article>
+
+        <article class="card" data-status="confirmed">
+          <h3>高陽 / 首爾 <span class="badge confirmed">已確認</span></h3>
+          <span class="en">Goyang Stadium, Goyang (Seoul area)</span>
+          <p class="meta-line">2027年4月17日 | 19:30 KST | 巡迴尾站 Tour closer</p>
+          <dl class="fields">
+            <dt>日期 <span class="en-label">Dates</span></dt>
+            <dd>2027年4月17日，巡迴尾站</dd>
+            <dt>場地 <span class="en-label">Venue</span></dt>
+            <dd>高陽綜合運動場（Goyang Stadium）<br>
+              <span class="loc-note">高陽市，首爾西北近郊（約略位置）</span>
+            </dd>
+            <dt>門票 <span class="en-label">Tickets</span></dt>
+            <dd>Melon Ticket 售票；Weverse 付費全球會員優先購票，公開發售 2026年11月30日</dd>
+            <dt>票價 <span class="en-label">Price</span></dt>
+            <dd>₩143,000 - 187,000，每個帳戶限購 3 張</dd>
+            <dt>銷售狀態 <span class="en-label">Status</span></dt>
+            <dd>據報很快售罄 <span class="badge unconfirmed">未經證實</span></dd>
+            <dt>由香港出發 <span class="en-label">From HK</span></dt>
+            <dd>約 3.5 小時直航</dd>
+          </dl>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="japan" aria-labelledby="japan-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="japan-h">日本場（已完結） <span class="badge soldout">已完結</span></h2>
+        <p>日本段已於 2026年12月6日 完成。</p>
+      </div>
+      <div class="card">
+        <h3>2026年10月至12月</h3>
+        <span class="en">Japan leg, completed</span>
+        <dl class="fields">
+          <dt>城市 <span class="en-label">Cities</span></dt>
+          <dd>大阪、名古屋、札幌、福岡、東京</dd>
+          <dt>最終場次 <span class="en-label">Final shows</span></dt>
+          <dd>2026年12月5日、6日，東京巨蛋（Tokyo Dome）</dd>
+          <dt>狀態 <span class="en-label">Status</span></dt>
+          <dd>已完結 <span class="badge soldout">已完結</span></dd>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section id="tour2027" aria-labelledby="tour2027-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="tour2027-h">2MAN ARENA TOUR 2027 <span class="badge tba">詳情待公佈</span></h2>
+        <p>新巡迴於 2026年12月6日 在東京巨蛋公佈。</p>
+      </div>
+      <div class="card">
+        <h3>2MAN ARENA TOUR 2027 <span class="badge tba">詳情待公佈</span></h3>
+        <span class="en">Japan only, duo format</span>
+        <dl class="fields">
+          <dt>形式 <span class="en-label">Format</span></dt>
+          <dd>首個雙人陣容（duo）巡迴</dd>
+          <dt>範圍 <span class="en-label">Scope</span></dt>
+          <dd>只限日本，沒有香港站</dd>
+          <dt>規模與日期 <span class="en-label">Scale</span></dt>
+          <dd>6 城 12 場，2027年10月19日 至 12月26日</dd>
+          <dt>城市 <span class="en-label">Cities</span></dt>
+          <dd>大阪城 Hall（Osaka-jo Hall）、真駒內（札幌 Makomanai）、埼玉、福岡、橫濱、名古屋</dd>
+          <dt>嘉賓與售票安排 <span class="en-label">Guests &amp; tickets</span></dt>
+          <dd>待公佈 <span class="badge tba">待公佈</span></dd>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section id="unverified" aria-labelledby="unverified-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="unverified-h">傳聞與未證實 <span class="badge unconfirmed">UNCONFIRMED</span></h2>
+        <p>以下項目在公開資訊中出現，但未經官方渠道確認。請勿單憑這些資訊安排行程或付款。</p>
+      </div>
+
+      <ul class="plain-list">
+        <li>
+          <div class="row"><strong>聚合網站錯列香港站日期</strong><span class="badge unconfirmed">未經證實</span></div>
+          <p>有聚合網站把香港站列為 2027年3月4至7日，與官方公佈的 1月21日及22日 衝突，判定為錯誤資料，請忽略。</p>
+        </li>
+        <li>
+          <div class="row"><strong>澳洲墨爾本與雪梨的日期及場地</strong><span class="badge unconfirmed">未經證實</span></div>
+          <p>墨爾本 2027年3月17日、雪梨 2027年3月19日 只有 wiki 級別來源。場地方面其中一個 wiki 來源寫「Afterpay Arena」，本頁不作判定，也未見官方確認。</p>
+        </li>
+        <li>
+          <div class="row"><strong>部分已公佈場次被取消</strong><span class="badge unconfirmed">未經證實</span></div>
+          <p>2026年11月9日的重新公佈提到，部分原定場次因「當前全球局勢」取消，但具體是哪幾場尚未確認。</p>
+        </li>
+        <li>
+          <div class="row"><strong>香港站售罄</strong><span class="badge soldout">已核實</span></div>
+          <p>香港站已售罄：東網 2026-11-18 報道主辦宣布兩場全部售罄（事後由 Instinct 核實）。請留意 Ticketflap 餘票釋出。</p>
+        </li>
+        <li>
+          <div class="row"><strong>高陽 / 首爾站售罄報道</strong><span class="badge unconfirmed">未經證實</span></div>
+          <p>據報高陽站很快售罄，同樣未經直接核實。</p>
+        </li>
+        <li>
+          <div class="row"><strong>不在巡迴名單上的城市</strong><span class="badge tba">暫無場次</span></div>
+          <p>曼谷、馬尼拉、澳門、中國內地 均不在 11 城名單內，也沒有官方消息。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="watch" aria-labelledby="watch-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="watch-h">觀察清單 Watch list</h2>
+        <p>最值得定期查看的三個頁面。</p>
+      </div>
+      <ul class="plain-list">
+        <li>
+          <div class="row"><strong>Ticketflap 香港站餘票</strong><span class="badge tba">待餘票</span></div>
+          <p><a href="https://www.ticketflap.com/yoasobi2027" target="_blank" rel="noopener">www.ticketflap.com/yoasobi2027</a></p>
+        </li>
+        <li>
+          <div class="row"><strong>YOASOBI 官方 X</strong><span class="badge confirmed">官方公告</span></div>
+          <p><a href="https://x.com/YOASOBI_staff" target="_blank" rel="noopener">x.com/YOASOBI_staff</a></p>
+        </li>
+        <li>
+          <div class="row"><strong>Ticket Plus 台北餘票公告</strong><span class="badge tba">待餘票</span></div>
+          <p><a href="https://ticketplus.com.tw/" target="_blank" rel="noopener">ticketplus.com.tw</a></p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="sources" aria-labelledby="sources-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="sources-h">資料來源 Sources</h2>
+        <p>按可信度分類的編號清單，所有連結均指向原始頁面。</p>
+      </div>
+      <ol class="sources">
+        <li>
+          <span class="src-name">Ticketflap</span> <span class="badge confirmed">官方售票</span>
+          <span class="src-desc">香港站官方售票平台</span>
+          <a class="src-url" href="https://www.ticketflap.com/yoasobi2027" target="_blank" rel="noopener">https://www.ticketflap.com/yoasobi2027</a>
+        </li>
+        <li>
+          <span class="src-name">YOASOBI 官方 X @YOASOBI_staff</span> <span class="badge confirmed">官方公告</span>
+          <span class="src-desc">官方公佈，包括 2026年11月9日 的香港站日期公告</span>
+          <a class="src-url" href="https://x.com/YOASOBI_staff" target="_blank" rel="noopener">https://x.com/YOASOBI_staff</a>
+        </li>
+        <li>
+          <span class="src-name">Ticket Plus 遠大售票系統</span> <span class="badge confirmed">官方售票</span>
+          <span class="src-desc">台北站官方售票平台</span>
+          <a class="src-url" href="https://ticketplus.com.tw/" target="_blank" rel="noopener">https://ticketplus.com.tw/</a>
+        </li>
+        <li>
+          <span class="src-name">Ticketmaster SG</span> <span class="badge confirmed">官方售票</span>
+          <span class="src-desc">新加坡站官方售票平台</span>
+          <a class="src-url" href="https://ticketmaster.sg" target="_blank" rel="noopener">https://ticketmaster.sg</a>
+        </li>
+        <li>
+          <span class="src-name">yoasobi.sozolive.asia</span> <span class="badge confirmed">官方售票</span>
+          <span class="src-desc">新加坡場次官方頁面</span>
+          <a class="src-url" href="https://yoasobi.sozolive.asia" target="_blank" rel="noopener">https://yoasobi.sozolive.asia</a>
+        </li>
+        <li>
+          <span class="src-name">The Straits Times</span> <span class="badge tba">傳媒</span>
+          <span class="src-desc">新加坡國家體育場場次報道；指該場為巡迴唯一東南亞站</span>
+          <a class="src-url" href="https://www.straitstimes.com/life/entertainment/j-pop-stars-yoasobi-to-perform-at-national-stadium-in-february-only-se-asian-show-of-their-tour" target="_blank" rel="noopener">https://www.straitstimes.com/life/entertainment/j-pop-stars-yoasobi-to-perform-at-national-stadium-in-february-only-se-asian-show-of-their-tour</a>
+        </li>
+        <li>
+          <span class="src-name">Wikipedia：List of YOASOBI live performances</span> <span class="badge unconfirmed">wiki 級</span>
+          <span class="src-desc">澳洲場次等未經證實資料的來源</span>
+          <a class="src-url" href="https://en.wikipedia.org/wiki/List_of_Yoasobi_live_performances" target="_blank" rel="noopener">https://en.wikipedia.org/wiki/List_of_Yoasobi_live_performances</a>
+        </li>
+        <li>
+          <span class="src-name">otomo.net</span> <span class="badge tba">背景</span>
+          <span class="src-desc">巡迴背景資料</span>
+          <a class="src-url" href="https://otomo.net/contents/1015685" target="_blank" rel="noopener">https://otomo.net/contents/1015685</a>
+        </li>
+        <li>
+          <span class="src-name">Gloob</span> <span class="badge tba">背景</span>
+          <span class="src-desc">早期香港站報道（當時場地尚未公佈）</span>
+          <a class="src-url" href="https://www.gloob.co/2026/07/22/yoasobi-hong-kong-concert-2026-27/" target="_blank" rel="noopener">https://www.gloob.co/2026/07/22/yoasobi-hong-kong-concert-2026-27/</a>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>本頁為非官方歌迷整理，資料截至 2026-12-08 (Data as of)。</p>
+    <p>一切以主辦方及官方售票平台公佈為準；票價與售罄狀態可能隨時變動。</p>
+  </div>
+<p style="font-size:12px;opacity:.7">內容由 Research Mind (Instinct-Research-Po) 生成。Instinct 只作三項事實修正：移除無來源嘅主辦單位字句；香港站售罄狀態按東網報道更新（3 處）。原檔：index.mind-original.html</p></footer>
+
+<script>
+(function () {
+  "use strict";
+
+  var filterButtons = Array.prototype.slice.call(
+    document.querySelectorAll(".filters button[data-filter]")
+  );
+  var cityCards = Array.prototype.slice.call(
+    document.querySelectorAll("#others .card[data-status]")
+  );
+
+  function applyFilter(filter) {
+    cityCards.forEach(function (card) {
+      var status = card.getAttribute("data-status");
+      var show = filter === "all" || status === filter;
+      card.classList.toggle("hidden", !show);
+    });
+  }
+
+  filterButtons.forEach(function (button) {
+    button.addEventListener("click", function () {
+      filterButtons.forEach(function (other) {
+        other.setAttribute("aria-pressed", other === button ? "true" : "false");
+      });
+      applyFilter(button.getAttribute("data-filter"));
+    });
+  });
+
+  // No-JS fallback: every card stays visible by default.
+  applyFilter("all");
+})();
+</script>
+</body>
+</html>
